@@ -1,0 +1,13 @@
+# Third-party notices
+
+No license has been chosen for this project's own code, text and drawings. The owner decides.
+
+| Part | License |
+|---|---|
+| Atkinson Hyperlegible Next font | SIL Open Font License 1.1 |
+| Tesseract.js, its core and PGlite | Apache License 2.0 |
+| English reading data for Tesseract, ZXing WASM, Hono, Better Auth, Kysely, pg, marked, qrcode | MIT |
+| Nodemailer | MIT-0 |
+| Food pictures in `public/img/food`, from Noto Emoji by Google, unchanged. `chips.svg` was drawn for this project | Apache License 2.0 |
+
+Full license texts come with each package in `node_modules`. Nutrition figures come from USDA FoodData Central, which is public domain. Videos belong to their makers and play from YouTube. The small pictures in `public/img/v` are the video makers' own, shown only to point to their videos. No permission was asked for. Links go to the original sources.
